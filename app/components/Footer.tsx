@@ -68,7 +68,7 @@ export default function Footer() {
             <h4>Contact Us</h4>
             <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
               <div style={{ fontSize: "0.8125rem", lineHeight: 1.6 }}>
-                B-203, Sector 63A, Noida Uttar Pradesh<br />India 201307
+                D-98, Block D, Sector 80, Noida<br />Uttar Pradesh 201305
               </div>
               <div style={{ fontSize: "0.8125rem" }}>
                 {projectPage ? PROJECTS_PHONE_DISPLAY : "+91-9540263987, 9354299513"}

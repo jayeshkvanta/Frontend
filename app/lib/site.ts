@@ -25,10 +25,10 @@ export const isProjectServicePath = (path?: string | null) =>
 
 export const ADDRESS = {
   "@type": "PostalAddress",
-  streetAddress: "B-203, Sector 63A",
+  streetAddress: "D-98, Block D, Sector 80",
   addressLocality: "Noida",
   addressRegion: "Uttar Pradesh",
-  postalCode: "201307",
+  postalCode: "201305",
   addressCountry: "IN",
 } as const;
 
@@ -122,12 +122,7 @@ export const ORG_JSON_LD = {
       description:
         "Solar inverter repair and service centre in Noida — on-grid, off-grid, hybrid, string and central inverter repair, PCB repair, AMC and solar plant maintenance for Delhi NCR and pan India.",
       address: ADDRESS,
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 28.6206,
-        longitude: 77.3855,
-      },
-      hasMap: "https://www.google.com/maps/search/?api=1&query=Sunce+Renewables+Sector+63A+Noida",
+      hasMap: "https://www.google.com/maps/search/?api=1&query=D-98+Block+D+Sector+80+Noida+Uttar+Pradesh+201305",
       openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: [

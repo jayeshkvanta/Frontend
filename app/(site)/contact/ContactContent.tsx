@@ -61,7 +61,7 @@ export default function ContactPage() {
             <div style={{ width: 60, height: 2, background: "#ccc", marginBottom: 24 }} />
             
             <p style={{ fontSize: "0.875rem", color: "var(--ink-3)", lineHeight: 1.7, marginBottom: 24 }}>
-              B-203, Sector 63A, Noida (U.P.) 201307
+              D-98, Block D, Sector 80, Noida (U.P.) 201305
             </p>
 
             <div style={{ marginBottom: 24 }}>
@@ -77,7 +77,7 @@ export default function ContactPage() {
 
             <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid #eee", height: 300 }}>
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.48227653545!2d77.3879783!3d28.6153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a53697e871%3A0x6b77c1d7f6b0f0a0!2sNoida%2C%20Uttar%20Pradesh%20201307!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                src="https://www.google.com/maps?q=D-98%2C+Block+D%2C+Sector+80%2C+Noida%2C+Uttar+Pradesh+201305&output=embed" 
                 width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
             </div>

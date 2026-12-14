@@ -464,7 +464,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How Sunce Renewables works",
         paragraphs: [
-          "We are based at Sector 63A, Noida, with our own repair workshop. Share your inverter brand, model and error code on call or WhatsApp — we first narrow the fault remotely, then either fix it on site or bring it to the workshop for component-level repair. You always get an estimate before any repair starts, and a warranty on the work done.",
+          "We are based at Sector 80, Noida, with our own repair workshop. Share your inverter brand, model and error code on call or WhatsApp — we first narrow the fault remotely, then either fix it on site or bring it to the workshop for component-level repair. You always get an estimate before any repair starts, and a warranty on the work done.",
         ],
       },
     ],

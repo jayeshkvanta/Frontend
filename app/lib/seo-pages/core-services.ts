@@ -397,7 +397,7 @@ export const CORE_SERVICES: LandingPage[] = [
       {
         heading: "Contact",
         paragraphs: [
-          "Sunce Renewables Private Ltd., D-98, Sector - 80, Noida (U.P.) - 201307",
+          "Sunce Renewables Private Ltd., D-98, Block D, Sector 80, Noida (U.P.) - 201305",
           `Phone: ${PROJECTS_PHONE_DISPLAY}`,
           "Email: info@suncerenewable.com, vedansh@suncerenewable.com, ajeet@suncerenewable.com, divy@suncerenewable.com",
           "Web: www.suncerenewable.com",
@@ -522,7 +522,7 @@ export const CORE_SERVICES: LandingPage[] = [
       {
         heading: "Contact",
         paragraphs: [
-          "Sunce Renewables Private Ltd., D-98, Sector - 80, Noida (U.P.) - 201307",
+          "Sunce Renewables Private Ltd., D-98, Block D, Sector 80, Noida (U.P.) - 201305",
           `Phone: ${PROJECTS_PHONE_DISPLAY}`,
           "Email: info@suncerenewable.com",
           "Web: www.suncerenewable.com",

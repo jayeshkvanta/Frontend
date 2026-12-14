@@ -116,8 +116,12 @@ const GLOBAL_CSS = `
   .hh-bgs { position: absolute; inset: 0; pointer-events: none; }
   .hh-bg { position: absolute; inset: 0; background-size: cover; background-repeat: no-repeat; opacity: 0; transition: opacity 1s ease; }
   .hh-bg.is-on { opacity: 1; }
-  .hh-car { width: 380px; background: #fff; border: 1px solid var(--border-site); border-radius: 16px; padding: 22px 24px 18px; align-self: center; }
-  .hh-car-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .hh-car { width: 380px; background: #fff; border: 1px solid var(--border-site); border-radius: 16px; overflow: hidden; align-self: center; }
+  .hh-car-media { position: relative; height: 160px; background: var(--brand-soft); }
+  .hh-car-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity 0.8s ease, transform 1.2s ease; }
+  .hh-car-img.is-on { opacity: 1; transform: none; }
+  .hh-car-body { padding: 18px 24px 16px; }
+  .hh-car-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
   .hh-car-kicker { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
   .hh-car-count { font-size: 0.75rem; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
   .hh-car-slides { display: grid; }
@@ -433,13 +437,7 @@ function Hero() {
   return (
     <section className="home-hero hh">
       <div className="hh-bgs" aria-hidden="true">
-        {HERO_SERVICES.map((sv, i) => (
-          <div
-            key={sv.href}
-            className={`hh-bg${i === slide ? " is-on" : ""}`}
-            style={{ backgroundImage: `url('${sv.img}')`, backgroundPosition: sv.pos }}
-          />
-        ))}
+        <div className="hh-bg is-on" style={{ backgroundImage: "url('/hero.webp')", backgroundPosition: "center" }} />
       </div>
       <div className="hh-overlay" aria-hidden="true" />
 
@@ -498,6 +496,19 @@ function Hero() {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
+          <div className="hh-car-media">
+            {HERO_SERVICES.map((sv, i) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={sv.href}
+                src={sv.img}
+                alt={sv.title}
+                className={`hh-car-img${i === slide ? " is-on" : ""}`}
+                style={{ objectPosition: sv.pos }}
+              />
+            ))}
+          </div>
+          <div className="hh-car-body">
           <div className="hh-car-top">
             <span className="hh-car-kicker">Our Services</span>
             <span className="hh-car-count">0{slide + 1} / 0{HERO_SERVICES.length}</span>
@@ -539,6 +550,7 @@ function Hero() {
               <button type="button" aria-label="Next service" onClick={() => go(slide + 1)}><LuChevronRight size={16} aria-hidden /></button>
             </div>
           </div>
+          </div>
         </div>
       </div>
 
@@ -562,7 +574,7 @@ const HERO_SERVICES = [
     title: "Solar Inverter Repair",
     sub: "AMC · O&M · PCB Repair",
     href: "/services/solar-inverter",
-    img: "/4.webp",
+    img: "/services/photos/inverter-relay-board.jpg",
     pos: "center",
     desc: "Component-level repair for all major inverter brands, preventive maintenance, AMCs and complete plant O&M.",
   },
@@ -571,7 +583,7 @@ const HERO_SERVICES = [
     sub: "Solar · Substation · TL",
     href: "/services/design-pmc",
     img: "/sunce1.jpeg",
-    pos: "center",
+    pos: "center 78%",
     desc: "IEC / IS compliant design for solar plants, substations and transmission lines, with independent project management.",
   },
   {
@@ -586,8 +598,8 @@ const HERO_SERVICES = [
     title: "IoT & SCADA",
     sub: "Real-time monitoring",
     href: "/services/iot-scada",
-    img: "/sunce2.jpg",
-    pos: "center 35%",
+    img: "/services/photos/inverter-data-logging-site.jpg",
+    pos: "center 30%",
     desc: "String and inverter-level monitoring with our own SNet devices, live dashboards and automated alerts.",
   },
 ];
@@ -1087,7 +1099,7 @@ function About() {
         <div className="rv" style={{ transitionDelay: "0.15s" }}>
           <span className="slabel">Who We Are</span>
           <h2 className="h-sec" style={{ marginBottom: 20 }}>Powering India&apos;s Clean Energy Future</h2>
-          <p className="body-p">Founded in 2017, Sunce Renewables Pvt. Ltd. is headquartered in Sector 63, NOIDA. We provide innovative products and service solutions — delivering expert consultancy from project conception all the way to commissioning.</p>
+          <p className="body-p">Founded in 2017, Sunce Renewables Pvt. Ltd. is headquartered in Sector 80, NOIDA. We provide innovative products and service solutions — delivering expert consultancy from project conception all the way to commissioning.</p>
           <p className="body-p">Our engineers design solar plants, substations and transmission lines, build them through EPC, manage projects through PMC, keep running plants healthy with PCB-level inverter repair and O&amp;M, and give owners full visibility through IoT &amp; SCADA monitoring.</p>
           <div className="sp-list">
             {sp.map((item) => (
@@ -1220,7 +1232,7 @@ function CTA() {
           <ul className="hp-cta-contact">
             <li><LuPhone size={16} aria-hidden /> <a href="tel:+919540263987">+91 95402 63987</a></li>
             <li><LuMail size={16} aria-hidden /> <a href="mailto:info@suncerenewable.com">info@suncerenewable.com</a></li>
-            <li><LuMapPin size={16} aria-hidden /> B-203, Sector 63A, Noida, Uttar Pradesh 201307</li>
+            <li><LuMapPin size={16} aria-hidden /> D-98, Block D, Sector 80, Noida, Uttar Pradesh 201305</li>
           </ul>
         </div>
         <form className="hp-form" onSubmit={submit} noValidate>

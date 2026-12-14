@@ -10,7 +10,7 @@ export const PILLAR: LandingPage = {
   h1: "Solar Inverter Repair Services by Trusted Inverter Experts",
   kicker: "Solar Inverter Repair Company · Noida · Pan India",
   intro: [
-    "Sunce Renewables is a solar inverter repair company based in Sector 63A, Noida. Since 2017 our solar inverter repair experts have restored residential, commercial and industrial inverters for rooftop owners, EPC companies, factories and utility-scale solar plants across Delhi NCR and India.",
+    "Sunce Renewables is a solar inverter repair company based in Sector 80, Noida. Since 2017 our solar inverter repair experts have restored residential, commercial and industrial inverters for rooftop owners, EPC companies, factories and utility-scale solar plants across Delhi NCR and India.",
     "A stopped inverter means zero generation, even when your solar panels are working perfectly. Our technicians diagnose the actual fault — down to the PCB and component level — and repair it, instead of pushing you towards an expensive replacement.",
   ],
   keywords: [

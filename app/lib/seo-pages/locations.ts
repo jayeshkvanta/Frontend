@@ -95,7 +95,7 @@ export const LOCATIONS: LandingPage[] = [
       "rooftop solar repair noida",
     ],
     localIntro:
-      "Sunce Renewables is headquartered at B-203, Sector 63A, Noida, with our solar inverter repair workshop in the same city. That makes us one of the closest specialist solar inverter repair companies for homes, housing societies, offices and factories in Noida.",
+      "Sunce Renewables is headquartered at D-98, Block D, Sector 80, Noida, with our solar inverter repair workshop in the same city. That makes us one of the closest specialist solar inverter repair companies for homes, housing societies, offices and factories in Noida.",
     areas: [
       "Sector 62, 63 and 63A",
       "Sector 18 and Sector 16",
@@ -112,7 +112,7 @@ export const LOCATIONS: LandingPage[] = [
     faqs: [
       {
         q: "Where is your solar inverter repair centre in Noida?",
-        a: "Our office and repair facility is at B-203, Sector 63A, Noida, Uttar Pradesh 201307. Please call +91-9540263987 before visiting.",
+        a: "Our office and repair facility is at D-98, Block D, Sector 80, Noida, Uttar Pradesh 201305. Please call +91-9540263987 before visiting.",
       },
       {
         q: "Do you visit homes and housing societies in Noida?",
