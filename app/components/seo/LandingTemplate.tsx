@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { existsSync } from "node:fs";
 import path from "node:path";
+import PhotoCarousel from "./PhotoCarousel";
 import JsonLd from "../JsonLd";
 import { breadcrumbJsonLd } from "../../lib/seo";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "../../lib/site";
@@ -37,7 +38,11 @@ type Props = {
 /** Keeps only photos whose file exists in /public, so a missing upload never shows a broken image. */
 type GalleryItem = { src: string; alt: string; poster?: boolean };
 const existingPhotos = (items: GalleryItem[] = []) =>
-  items.filter((g) => existsSync(path.join(process.cwd(), "public", g.src)));
+  items.filter(
+    (g, i) =>
+      items.findIndex((x) => x.src === g.src) === i &&
+      existsSync(path.join(process.cwd(), "public", g.src)),
+  );
 
 const slugify = (t: string) =>
   t.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -120,6 +125,9 @@ export default function LandingTemplate({
   // bullets render as cards keep the full width, so they are skipped.
   const sectionPhotos = available.filter((g) => !g.poster && g.src !== heroPhoto?.src);
   const posters = available.filter((g) => g.poster && g.src !== heroPhoto?.src);
+  // Every photo of the page, hero first: both carousels show the same set.
+  const carouselPhotos = [...(heroPhoto ? [heroPhoto] : []), ...sectionPhotos];
+  const startAt = (src: string) => Math.max(0, carouselPhotos.findIndex((p) => p.src === src));
 
   const photoFor = new Map<string, { photo: GalleryItem; reverse: boolean }>();
   {
@@ -138,6 +146,8 @@ export default function LandingTemplate({
       gap = 1; // leave at least one plain section between photo sections
     }
   }
+  // Only the first photo beside the text is a carousel; later ones stay single photos.
+  const firstPhotoSection = [...photoFor.keys()][0];
   const toc = sections.filter((s) => s.level !== 3);
   const showToc = toc.length >= 6;
   return (
@@ -180,14 +190,8 @@ export default function LandingTemplate({
           )}
           </div>
           {heroPhoto && (
-            <div className={`lp-hero-media${heroPhoto.fit === "contain" ? " is-contain" : ""}`}>
-              {heroPhoto.fit === "contain" && (
-                // Blurred copy fills the frame behind an image shown whole (posters, product shots).
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={heroPhoto.src} alt="" aria-hidden="true" className="lp-hero-bg" />
-              )}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={heroPhoto.src} alt={heroPhoto.alt} className="lp-hero-img" fetchPriority="high" />
+            <div className="lp-hero-media">
+              <PhotoCarousel photos={carouselPhotos} eager />
             </div>
           )}
         </div>
@@ -243,8 +247,12 @@ export default function LandingTemplate({
                     {b.section.bullets && <Bullets items={b.section.bullets} />}
                   </div>
                   <figure className="lp-split-media">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={photoFor.get(b.section.heading)!.photo.src} alt={photoFor.get(b.section.heading)!.photo.alt} loading="lazy" />
+                    {b.section.heading === firstPhotoSection ? (
+                      <PhotoCarousel photos={carouselPhotos} start={startAt(photoFor.get(b.section.heading)!.photo.src)} />
+                    ) : (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={photoFor.get(b.section.heading)!.photo.src} alt={photoFor.get(b.section.heading)!.photo.alt} loading="lazy" />
+                    )}
                   </figure>
                 </section>
               ) : (

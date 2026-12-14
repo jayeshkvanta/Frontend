@@ -53,18 +53,18 @@ export default function CareerPage() {
       desc: "Design, configure, and maintain SCADA systems for solar plant monitoring. Experience with major inverter brands preferred.",
     },
     {
-      title: "Project Manager — Solar Plant Maintenance",
+      title: "Project Manager — Solar O&M",
       location: "NOIDA / Remote",
       type: "Full-Time",
       dept: "Project Management",
-      desc: "Lead end-to-end maintenance projects for large-scale solar installations. PMP certification is a plus.",
+      desc: "Lead end-to-end O&M projects for large-scale solar installations. PMP certification is a plus.",
     },
     {
       title: "Business Development Executive",
       location: "NOIDA",
       type: "Full-Time",
       dept: "Sales & Growth",
-      desc: "Drive growth by acquiring new solar plant maintenance contracts and expanding service partnerships across India.",
+      desc: "Drive growth by acquiring new solar plant O&M contracts and expanding service partnerships across India.",
     },
     {
       title: "PCB Repair Specialist",

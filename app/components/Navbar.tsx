@@ -77,7 +77,7 @@ export default function Navbar({ onOpen }: { onOpen?: () => void }) {
             }}
           >
             <img
-              src="/logo.jpg"
+              src="/logo.png"
               alt="Sunce"
               style={{ width: 62, height: 62, objectFit: "contain", display: "block" }}
               onError={(e) => {
@@ -93,9 +93,10 @@ export default function Navbar({ onOpen }: { onOpen?: () => void }) {
               className="nv-brand-name"
               style={{
                 fontSize: "0.875rem",
-                fontWeight: 400,
+                fontWeight: 600,
                 color: "var(--ink)",
                 lineHeight: 1.2,
+                marginBottom: 3,
               }}
             >
               Sunce Renewables
@@ -103,14 +104,17 @@ export default function Navbar({ onOpen }: { onOpen?: () => void }) {
             <div
               className="nv-brand-sub"
               style={{
-                fontSize: "0.625rem",
+                fontSize: "0.5625rem",
                 color: "var(--ink-3)",
-                letterSpacing: "0.02em",
-                whiteSpace: "nowrap",
-                fontWeight: 400,
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                lineHeight: 1.45,
+                fontWeight: 500,
               }}
             >
-              Imagination – Innovation – Integration – Implementation
+              Imagination · Innovation
+              <br />
+              Integration · Implementation
             </div>
           </div>
         </Link>

@@ -6,7 +6,7 @@ import ContactContent from "./ContactContent";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Solar Inverter Repair Services | Get in Touch",
   description:
-    "Contact Sunce Renewables for solar inverter repair, AMC, breakdown support and solar plant maintenance across India. Based in Noida — call or WhatsApp us today.",
+    "Contact Sunce Renewables for solar inverter repair, AMC, breakdown support and solar plant O&M across India. Based in Noida — call or WhatsApp us today.",
   path: "/contact",
   keywords: [
     "solar inverter repair contact",

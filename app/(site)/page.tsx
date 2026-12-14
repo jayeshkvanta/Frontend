@@ -6,7 +6,7 @@ import { SITE_URL } from "../lib/site";
 
 const TITLE = "Solar Inverter Repair, EPC & PMC, SCADA | Sunce Renewables";
 const DESCRIPTION =
-  "Sunce Renewables: solar inverter repair & AMC; solar, substation & transmission line design & PMC; solar EPC; and IoT & SCADA monitoring across India.";
+  "Sunce Renewables: solar inverter repair, AMC & O&M; solar, substation & transmission line design & PMC; solar EPC; and IoT & SCADA monitoring across India.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

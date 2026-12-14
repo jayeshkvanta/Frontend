@@ -47,8 +47,8 @@ export default function ManagementPage() {
       name: "Vedansh Shrivastava",
       role: "Founder & CTO",
       img: "/VEDANSH-SHRIVASTAVA-min.png.webp",
-      bio: "More Than 18 Years Of Experience In Solar Industry. Has Executed More Than 500MW. Expertise In Technology And Maintenance Of Solar Projects. Worked With Moser-Baer, Indosolar, RPG. Leadership Experience Of Handling More Team Of More Than 100 At Site And Office. Graduate In Electrical Engineering.",
-      expertise: ["Technology & Maintenance", "Inverter Engineering", "Team Leadership"],
+      bio: "More Than 18 Years Of Experience In Solar Industry. Has Executed More Than 500MW. Expertise In Technology And O&M Of Solar Project. Worked With Moser-Baer, Indosolar, RPG. Leadership Experience Of Handling More Team Of More Than 100 At Site And Office. Graduate In Electrical Engineering.",
+      expertise: ["Technology & O&M", "Inverter Engineering", "Team Leadership"],
     },
   ];
 

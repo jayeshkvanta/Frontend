@@ -28,7 +28,7 @@ const SERVICE_AREAS = [
   { label: "IoT & SCADA monitoring", href: "/services/iot-scada" },
   { label: "Solar inverter repair in Noida", href: "/solar-inverter-repair/noida" },
   { label: "Solar inverter maintenance & AMC", href: "/services/solar-inverter-maintenance-amc" },
-  { label: "Solar plant maintenance services", href: "/services/solar-plant-operation-maintenance" },
+  { label: "Solar plant O&M services", href: "/services/solar-plant-operation-maintenance" },
   { label: "SNet monitoring products", href: "/products" },
   { label: "Brands we repair", href: "/brands" },
 ];
@@ -46,7 +46,7 @@ const TABS: ServiceTab[] = [
         When an inverter fails, replacement is not always the smartest option.
         Our team diagnoses string and central inverters from leading brands down
         to the PCB, including out-of-warranty units, and backs repairs with
-        preventive maintenance, AMC contracts and complete plant maintenance —
+        preventive maintenance, AMC contracts and complete plant O&amp;M —
         cleaning plans, electrical checks, breakdown response and service
         reporting.
       </>
@@ -60,7 +60,7 @@ const TABS: ServiceTab[] = [
       { label: "Solar inverter repair services", href: "/services/solar-inverter" },
       { label: "Solar inverter repair in Noida", href: "/solar-inverter-repair/noida" },
       { label: "Solar inverter maintenance & AMC", href: "/services/solar-inverter-maintenance-amc" },
-      { label: "Solar plant maintenance services", href: "/services/solar-plant-operation-maintenance" },
+      { label: "Solar plant O&M services", href: "/services/solar-plant-operation-maintenance" },
       { label: "Brands we repair", href: "/brands" },
     ],
   },
@@ -129,7 +129,7 @@ const TABS: ServiceTab[] = [
     points: [
       "String-level current and voltage monitoring with SNet devices",
       "Live dashboards with alerts for faults and underperformance",
-      "Data logging and reports for plant owners and maintenance teams",
+      "Data logging and reports for plant owners and O&M teams",
     ],
     links: [
       { label: "IoT & SCADA monitoring", href: "/services/iot-scada" },

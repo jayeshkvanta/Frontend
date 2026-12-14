@@ -531,7 +531,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Are cleaning, torque checks and insulation testing included?",
           "What is the response time for a breakdown?",
           "Are replacement parts included or billed separately?",
-          "Is there a discount if I bundle panel cleaning or plant maintenance?",
+          "Is there a discount if I bundle panel cleaning or O&M?",
         ],
       },
     ],

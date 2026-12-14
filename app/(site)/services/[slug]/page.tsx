@@ -14,24 +14,23 @@ const coreLinks = (exclude: string) => ({
 type Props = { params: Promise<{ slug: string }> };
 
 type Photo = { src: string; alt: string; fit?: "contain" };
-const poster = (file: string, alt: string): Photo => ({ src: `/services/${file}.jpg`, alt, fit: "contain" });
 
-/** One fixed image beside the H1 of each service page, different on every page. */
+/** First image of the carousel beside the H1, different on every service page. */
 const HERO_PHOTO: Record<string, Photo> = {
   "solar-inverter": { src: "/findmoreaboutus.webp", alt: "Sunce technicians repairing a central solar inverter at the Noida workshop" },
   "design-pmc": { src: "/sunce1.jpeg", alt: "Utility-scale ground-mounted solar plant" },
   epc: { src: "/sunce4.jpg", alt: "Technicians installing rooftop solar modules" },
   "iot-scada": { src: "/sunce2.jpg", alt: "Technician checking string inverters on site" },
-  "solar-inverter-maintenance-amc": poster("inverter-repair-workflow", "Faster, reliable solar inverter repair and maintenance support from Sunce"),
+  "solar-inverter-maintenance-amc": { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
   "solar-inverter-pcb-repair": { src: "/4.webp", alt: "Sunce technicians repairing solar inverter PCBs at the workshop" },
-  "on-grid-solar-inverter-repair": poster("inverter-multi-brand", "Multi-brand on-grid solar inverter repair support"),
-  "off-grid-solar-inverter-repair": poster("inverter-relay-repair", "Inverter relay fault diagnosis and relay circuit repair"),
-  "hybrid-solar-inverter-repair": poster("inverter-imported", "Component-level repair for imported and hybrid solar inverters"),
+  "on-grid-solar-inverter-repair": { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
+  "off-grid-solar-inverter-repair": { src: "/services/photos/inverter-relay-board.jpg", alt: "Relay circuit on a solar inverter control board" },
+  "hybrid-solar-inverter-repair": { src: "/services/photos/inverter-imported-unit.jpg", alt: "Imported solar inverter on the repair bench" },
   "string-and-central-inverter-repair": { src: "/design.png.webp", alt: "Central solar inverter cabinets on a rooftop plant", fit: "contain" },
   "commercial-industrial-solar-inverter-repair": { src: "/about-meeting.png", alt: "Planning a service programme with a commercial solar plant owner" },
-  "solar-inverter-troubleshooting": poster("inverter-data-logging", "Inverter data logging issues — log error diagnosis and data system repair"),
-  "solar-inverter-testing-commissioning": poster("project-execution-oversight", "Testing and commissioning oversight on a solar project"),
-  "solar-inverter-replacement": poster("inverter-out-of-warranty", "Out-of-warranty solar inverter repair as an alternative to replacement"),
+  "solar-inverter-troubleshooting": { src: "/services/photos/inverter-data-logging-site.jpg", alt: "Engineer checking an inverter data logger on site" },
+  "solar-inverter-testing-commissioning": { src: "/services/photos/execution-site.jpg", alt: "Solar project construction with mounting structures and module rows" },
+  "solar-inverter-replacement": { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
   "solar-plant-operation-maintenance": { src: "/hero.webp", alt: "Ground-mounted solar plant kept in good condition" },
   "solar-panel-repair": { src: "/sunce4.jpg", alt: "Technicians working on rooftop solar panels" },
   "scada-solar-monitoring": { src: "/SNet String Monitoring Box.webp", alt: "SNet string monitoring box for solar plant SCADA", fit: "contain" },

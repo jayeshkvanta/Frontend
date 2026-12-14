@@ -7,13 +7,13 @@ import CareerContent from "./CareerContent";
 export const metadata: Metadata = pageMetadata({
   title: "Careers — Solar Inverter Technician & SCADA Jobs",
   description:
-    "Join Sunce Renewables. Explore career openings for solar inverter technicians, SCADA engineers and solar maintenance professionals in Noida and pan-India field roles.",
+    "Join Sunce Renewables. Explore career openings for solar inverter technicians, SCADA engineers and solar O&M professionals in Noida and pan-India field roles.",
   path: "/career",
   keywords: [
     "solar jobs Noida",
     "solar inverter technician job",
     "SCADA engineer job solar",
-    "solar maintenance careers India",
+    "solar O&M careers India",
   ],
 });
 
@@ -27,7 +27,7 @@ export default function CareerPage() {
           name: "Careers at Sunce Renewables",
           url: `${SITE_URL}/career`,
           description:
-            "Career openings for solar inverter technicians, SCADA engineers and solar maintenance professionals.",
+            "Career openings for solar inverter technicians, SCADA engineers and solar O&M professionals.",
         }}
       />
       <JsonLd

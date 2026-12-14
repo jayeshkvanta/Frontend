@@ -10,6 +10,8 @@ import {
   LuArrowUpRight,
   LuCalendar,
   LuCheck,
+  LuChevronLeft,
+  LuChevronRight,
   LuFactory,
   LuHouse,
   LuLandmark,
@@ -58,7 +60,7 @@ const GLOBAL_CSS = `
   /* intro / about split */
   .cg { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-top: 40px; }
   .ab-media { position: relative; border-radius: 20px; overflow: visible; }
-  .ab-media img { width: 100%; height: auto; display: block; border-radius: 20px; }
+  .ab-media > img { width: 100%; height: auto; display: block; border-radius: 20px; }
   .ab-float { position: absolute; right: -28px; bottom: 32px; background: #fff; border-radius: 16px; padding: 18px 22px; display: grid; gap: 14px; box-shadow: 0 18px 40px rgba(15,23,42,0.14); border: 1px solid var(--border-site); }
   .ab-float-row { display: flex; align-items: center; gap: 12px; }
   .ab-float-ic { width: 40px; height: 40px; border-radius: 10px; background: var(--brand-tint); color: var(--brand); display: flex; align-items: center; justify-content: center; }
@@ -111,7 +113,42 @@ const GLOBAL_CSS = `
   .seg-title { font-size: 0.9375rem; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 6px; }
   .seg-desc { font-size: 0.8125rem; line-height: 1.6; color: var(--ink-2); margin: 0; max-width: 320px; }
   .hh { position: relative; overflow: hidden; background: #f6f8fd; min-height: 0; display: flex; flex-direction: column; padding: 100px var(--gutter) 0; }
-  .hh-bg { position: absolute; inset: 0; background: url('/hero.webp') center / cover no-repeat; pointer-events: none; }
+  .hh-bgs { position: absolute; inset: 0; pointer-events: none; }
+  .hh-bg { position: absolute; inset: 0; background-size: cover; background-repeat: no-repeat; opacity: 0; transition: opacity 1s ease; }
+  .hh-bg.is-on { opacity: 1; }
+  .hh-car { width: 380px; background: #fff; border: 1px solid var(--border-site); border-radius: 16px; padding: 22px 24px 18px; align-self: center; }
+  .hh-car-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .hh-car-kicker { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
+  .hh-car-count { font-size: 0.75rem; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .hh-car-slides { display: grid; }
+  .hh-car-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s 0.35s; }
+  .hh-car-slide.is-on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.5s ease 0.1s, transform 0.5s ease 0.1s, visibility 0s; }
+  .hh-car-sub { font-size: 0.6875rem; color: var(--ink-2); letter-spacing: 0.04em; margin-bottom: 4px; }
+  .hh-car-title { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 8px; }
+  .hh-car-desc { font-size: 0.8125rem; line-height: 1.6; color: var(--ink-2); margin: 0 0 12px; }
+  .hh-car-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8125rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .hh-car-link svg { transition: transform 0.25s; }
+  .hh-car-link:hover svg { transform: translateX(3px); }
+  .hh-car-nav { display: flex; align-items: center; gap: 14px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-site); }
+  .hh-car-bars { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .hh-car-bar { height: 4px; padding: 0; border: none; border-radius: 4px; background: var(--border-site); cursor: pointer; overflow: hidden; position: relative; }
+  .hh-car-bar.is-done { background: var(--brand); }
+  .hh-car-bar span, .svc-car-dot span { position: absolute; inset: 0; background: var(--brand); transform-origin: left; animation-name: carFill; animation-timing-function: linear; animation-fill-mode: forwards; }
+  @keyframes carFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .hh-car-arrows { display: flex; gap: 6px; }
+  .hh-car-arrows button { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border-mid); background: #fff; color: var(--ink); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.25s, color 0.25s, border-color 0.25s; }
+  .hh-car-arrows button:hover { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .hh-st { display: flex; align-items: center; gap: 10px; padding: 16px 22px; border-right: 1px solid var(--border-site); }
+  .hh-st:first-child { border-left: 1px solid var(--border-site); }
+  .svc-car { position: relative; height: 380px; border-radius: 20px; overflow: hidden; background: var(--brand-soft); }
+  .svc-car-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity 0.9s ease, transform 1.4s ease; }
+  .svc-car-img.is-on { opacity: 1; transform: none; }
+  .svc-car-cap { position: absolute; left: 16px; top: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; background: #fff; font-size: 0.75rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .svc-car-no { color: var(--ink-2); }
+  .svc-car-dots { position: absolute; left: 16px; bottom: 16px; display: flex; gap: 6px; }
+  .svc-car-dot { position: relative; width: 28px; height: 4px; padding: 0; border: none; border-radius: 4px; background: rgba(255,255,255,0.6); cursor: pointer; overflow: hidden; }
+  .svc-car-dot.is-on { width: 44px; }
+  @media (prefers-reduced-motion: reduce) { .hh-car-bar span, .svc-car-dot span { animation: none; transform: scaleX(1); } .hh-bg, .svc-car-img { transition: none; } }
   .hh-overlay { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(246,248,253,0.96) 0%, rgba(246,248,253,0.88) 40%, rgba(246,248,253,0.35) 66%, rgba(246,248,253,0.05) 100%); }
   .hh-main { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 48px; padding-bottom: 40px; }
   .hh-content { max-width: 640px; align-self: center; }
@@ -141,10 +178,11 @@ const GLOBAL_CSS = `
   .hh-svc:hover .hh-svc-arrow { color: var(--brand); transform: translate(2px, -2px); }
   @media (max-width: 1100px) {
     .hh-main { grid-template-columns: 1fr; align-items: start; gap: 40px; }
-    .hh-stats { min-width: 0; max-width: 560px; }
+    .hh-car { width: auto; max-width: 560px; }
     .hh-strip { grid-template-columns: 1fr 1fr; }
-    .hh-svc:nth-child(2n+1) { border-left: 1px solid var(--border-site); }
-    .hh-svc:nth-child(-n+2) { border-bottom: 1px solid var(--border-site); }
+    .hh-st:nth-child(2n+1) { border-left: 1px solid var(--border-site); }
+    .hh-st:nth-child(-n+2) { border-bottom: 1px solid var(--border-site); }
+    .svc-car { height: 320px; }
   }
   @media (max-width: 768px) {
     .hh { min-height: 0; padding-top: 92px; }
@@ -159,6 +197,8 @@ const GLOBAL_CSS = `
     .hh-stat-val { font-size: 0.875rem; }
     .hh-actions > * { flex: 1 1 100%; justify-content: center; }
     .hh-svc { padding: 14px 12px; gap: 8px; }
+    .hh-st { padding: 14px 12px; gap: 8px; }
+    .svc-car { height: 260px; }
     .hh-svc-arrow { display: none; }
   }
   .pc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -382,9 +422,25 @@ function Hero() {
     { Icon: LuGlobe, val: "Pan India", label: "Coverage" },
   ];
 
+  const [slide, setSlide] = useState(0);
+  const [cycle, setCycle] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const go = (i: number) => {
+    setSlide((i + HERO_SERVICES.length) % HERO_SERVICES.length);
+    setCycle((c) => c + 1);
+  };
+
   return (
     <section className="home-hero hh">
-      <div className="hh-bg" aria-hidden="true" />
+      <div className="hh-bgs" aria-hidden="true">
+        {HERO_SERVICES.map((sv, i) => (
+          <div
+            key={sv.href}
+            className={`hh-bg${i === slide ? " is-on" : ""}`}
+            style={{ backgroundImage: `url('${sv.img}')`, backgroundPosition: sv.pos }}
+          />
+        ))}
+      </div>
       <div className="hh-overlay" aria-hidden="true" />
 
       <div className="hh-main">
@@ -422,7 +478,7 @@ function Hero() {
             }}
           >
             Sunce Renewables designs, builds, maintains and monitors solar plants
-            across India solar inverter repair and AMC solar, substation and
+            across India — solar inverter repair, AMC &amp; O&amp;M; solar, substation and
             transmission line design with PMC; solar EPC; and IoT
             &amp; SCADA monitoring, all from a single expert team.
           </p>
@@ -436,41 +492,157 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hh-stats" style={fade(0.66)}>
-          {stats.map((st) => (
-            <div key={st.label} className="hh-stat">
-              <span className="hh-stat-ic"><st.Icon size={16} aria-hidden /></span>
-              <div>
-                <div className="hh-stat-val">{st.val}</div>
-                <div className="hh-stat-lbl">{st.label}</div>
+        <div
+          className="hh-car"
+          style={fade(0.66)}
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
+        >
+          <div className="hh-car-top">
+            <span className="hh-car-kicker">Our Services</span>
+            <span className="hh-car-count">0{slide + 1} / 0{HERO_SERVICES.length}</span>
+          </div>
+          <div className="hh-car-slides">
+            {HERO_SERVICES.map((sv, i) => (
+              <div key={sv.href} className={`hh-car-slide${i === slide ? " is-on" : ""}`} aria-hidden={i !== slide}>
+                <div className="hh-car-sub">{sv.sub}</div>
+                <div className="hh-car-title">{sv.title}</div>
+                <p className="hh-car-desc">{sv.desc}</p>
+                <Link href={sv.href} className="hh-car-link" tabIndex={i === slide ? 0 : -1}>
+                  Explore service <LuArrowRight size={15} aria-hidden />
+                </Link>
               </div>
+            ))}
+          </div>
+          <div className="hh-car-nav">
+            <div className="hh-car-bars">
+              {HERO_SERVICES.map((sv, i) => (
+                <button
+                  key={sv.href}
+                  type="button"
+                  aria-label={`Show ${sv.title}`}
+                  className={`hh-car-bar${i < slide ? " is-done" : ""}`}
+                  onClick={() => go(i)}
+                >
+                  {i === slide ? (
+                    <span
+                      key={cycle}
+                      style={{ animationDuration: `${SLIDE_MS}ms`, animationPlayState: paused ? "paused" : "running" }}
+                      onAnimationEnd={() => go(slide + 1)}
+                    />
+                  ) : null}
+                </button>
+              ))}
             </div>
-          ))}
+            <div className="hh-car-arrows">
+              <button type="button" aria-label="Previous service" onClick={() => go(slide - 1)}><LuChevronLeft size={16} aria-hidden /></button>
+              <button type="button" aria-label="Next service" onClick={() => go(slide + 1)}><LuChevronRight size={16} aria-hidden /></button>
+            </div>
+          </div>
         </div>
       </div>
 
-      <nav className="hh-strip" aria-label="Our services" style={fade(0.8)}>
-        {HERO_SERVICES.map((h, i) => (
-          <Link key={h.href} href={h.href} className="hh-svc">
-            <span className="hh-svc-no">0{i + 1}</span>
-            <span className="hh-svc-text">
-              <span className="hh-svc-title">{h.title}</span>
-              <span className="hh-svc-sub">{h.sub}</span>
-            </span>
-            <LuArrowUpRight className="hh-svc-arrow" size={16} aria-hidden />
-          </Link>
+      <div className="hh-strip" style={fade(0.8)}>
+        {stats.map((st) => (
+          <div key={st.label} className="hh-st">
+            <span className="hh-stat-ic"><st.Icon size={16} aria-hidden /></span>
+            <div>
+              <div className="hh-stat-val">{st.val}</div>
+              <div className="hh-stat-lbl">{st.label}</div>
+            </div>
+          </div>
         ))}
-      </nav>
+      </div>
     </section>
   );
 }
 
 const HERO_SERVICES = [
-  { title: "Solar Inverter Repair", sub: "AMC · PCB Repair", href: "/services/solar-inverter" },
-  { title: "Design & PMC", sub: "Solar · Substation · TL", href: "/services/design-pmc" },
-  { title: "EPC", sub: "Rooftop to utility scale", href: "/services/epc" },
-  { title: "IoT & SCADA", sub: "Real-time monitoring", href: "/services/iot-scada" },
+  {
+    title: "Solar Inverter Repair",
+    sub: "AMC · O&M · PCB Repair",
+    href: "/services/solar-inverter",
+    img: "/4.webp",
+    pos: "center",
+    desc: "Component-level repair for all major inverter brands, preventive maintenance, AMCs and complete plant O&M.",
+  },
+  {
+    title: "Design & PMC",
+    sub: "Solar · Substation · TL",
+    href: "/services/design-pmc",
+    img: "/sunce1.jpeg",
+    pos: "center",
+    desc: "IEC / IS compliant design for solar plants, substations and transmission lines, with independent project management.",
+  },
+  {
+    title: "EPC",
+    sub: "Rooftop to utility scale",
+    href: "/services/epc",
+    img: "/sunce4.jpg",
+    pos: "center",
+    desc: "End-to-end solar EPC under one contract, from 1 MW rooftops to 500 MW+ ground-mount plants.",
+  },
+  {
+    title: "IoT & SCADA",
+    sub: "Real-time monitoring",
+    href: "/services/iot-scada",
+    img: "/sunce2.jpg",
+    pos: "center 35%",
+    desc: "String and inverter-level monitoring with our own SNet devices, live dashboards and automated alerts.",
+  },
 ];
+
+/** How long each service stays on screen in the hero and About carousels. */
+const SLIDE_MS = 5000;
+
+/** About section: photos of the four services, changing on their own. */
+function ServiceCarousel() {
+  const [idx, setIdx] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [cycle, setCycle] = useState(0);
+  const go = (i: number) => {
+    setIdx((i + HERO_SERVICES.length) % HERO_SERVICES.length);
+    setCycle((c) => c + 1);
+  };
+  return (
+    <div className="svc-car" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+      {HERO_SERVICES.map((sv, i) => (
+        <img
+          key={sv.href}
+          src={sv.img}
+          alt={`Sunce Renewables ${sv.title}`}
+          className={`svc-car-img${i === idx ? " is-on" : ""}`}
+          style={{ objectPosition: sv.pos }}
+          loading={i === 0 ? "eager" : "lazy"}
+        />
+      ))}
+      <Link href={HERO_SERVICES[idx].href} className="svc-car-cap">
+        <span className="svc-car-no">0{idx + 1}</span>
+        {HERO_SERVICES[idx].title}
+        <LuArrowUpRight size={14} aria-hidden />
+      </Link>
+      <div className="svc-car-dots">
+        {HERO_SERVICES.map((sv, i) => (
+          <button
+            key={sv.href}
+            type="button"
+            aria-label={`Show ${sv.title}`}
+            className={`svc-car-dot${i === idx ? " is-on" : ""}`}
+            onClick={() => go(i)}
+          >
+            {i === idx ? (
+              <span
+                key={cycle}
+                style={{ animationDuration: `${SLIDE_MS}ms`, animationPlayState: paused ? "paused" : "running" }}
+                onAnimationEnd={() => go(idx + 1)}
+              />
+            ) : null}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 function CuttingEdgeIntro() {
   return (
@@ -485,9 +657,9 @@ function CuttingEdgeIntro() {
         <p className="sec-lead">
           From the first design drawing to years of reliable generation, Sunce
           covers four service lines: <strong>Solar Inverter Repair</strong>{" "}and
-          AMC; <strong>Design &amp; PMC</strong>{" "}for solar plants, substations up
+          AMC and plant O&amp;M; <strong>Design &amp; PMC</strong>{" "}for solar plants, substations up
           to 400 kV and transmission lines up to 765 kV; <strong>EPC</strong>{" "}from
-          rooftops to utility-scale plants; and <strong>IoT &amp; SCADA</strong>{" "}monitoring with our own SNet
+          rooftops to utility-scale plants; and <strong>IoT &amp; SCADA</strong>{" "}monitoring with our o wn SNet
           devices. Project owners, EPC firms and lenders across India rely on us
           for engineering they can build on and plants that keep performing.
         </p>
@@ -495,13 +667,7 @@ function CuttingEdgeIntro() {
 
       <div className="cg">
         <div className="rv ab-media">
-          <img
-            src="/findmoreaboutus.webp"
-            alt="Find out more about us"
-            onError={(e) => {
-              (e.currentTarget as HTMLImageElement).style.display = "none";
-            }}
-          />
+          <ServiceCarousel />
           <div className="ab-float">
             <div className="ab-float-row">
               <span className="ab-float-ic"><LuUsers size={18} aria-hidden /></span>
@@ -736,7 +902,7 @@ function ProductsShowcase() {
             </p>
             <div className="feat-sub">Our Service Lines</div>
             <ul className="feat-list">
-              <li><LuCheck size={16} aria-hidden /> Solar inverter repair &amp; AMC — all makes, out of warranty</li>
+              <li><LuCheck size={16} aria-hidden /> Solar inverter repair, AMC &amp; O&amp;M — all makes, out of warranty</li>
               <li><LuCheck size={16} aria-hidden /> Solar, substation &amp; transmission line design, PMC &amp; LIE</li>
               <li><LuCheck size={16} aria-hidden /> Solar EPC — rooftop to utility scale</li>
               <li><LuCheck size={16} aria-hidden /> IoT &amp; SCADA plant monitoring</li>
@@ -761,36 +927,6 @@ function ProductsShowcase() {
   );
 }
 
-function Ticker() {
-  const items = [
-    "Solar Inverter Repair & AMC",
-    "PCB Card-Level Diagnostics",
-    "Out-of-Warranty Services",
-    "Operation & Maintenance",
-    "Solar & Substation Design",
-    "Transmission Line Design",
-    "Solar EPC",
-    "Lender's Independent Engineering",
-    "IoT & SCADA Monitoring",
-    "Remote Plant Monitoring",
-    "Project Management (PMC)",
-    "Pan India Coverage",
-  ];
-
-  return (
-    <div style={{ background: "var(--brand-navy)", padding: "16px var(--gutter)" }}>
-      <div className="tk-grid">
-        {items.map((item) => (
-          <div key={item} className="tk-cell">
-            <LuSunMedium size={14} aria-hidden />
-            <span>{item}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 const SERVICES: Array<{
   Icon: IconType;
   title: string;
@@ -805,8 +941,8 @@ const SERVICES: Array<{
   {
     Icon: LuWrench,
     title: "Solar Inverter Repair",
-    sub: "Repair · Maintenance & AMC",
-    desc: "Component-level repair for all major brands, preventive maintenance and AMCs — we restore inverters that others would replace.",
+    sub: "Repair · Maintenance & AMC · O&M",
+    desc: "Component-level repair for all major brands, preventive maintenance, AMCs and complete plant O&M — we restore inverters that others would replace.",
     img: "/design.png.webp",
     href: "/services/solar-inverter",
     tag: null,
@@ -935,7 +1071,7 @@ function Segments() {
 }
 
 function About() {
-  const sp = ["Solar Inverter Repair & AMC", "Plant Maintenance", "Solar & Substation Design & PMC", "Solar EPC", "IoT & SCADA Monitoring", "Pan India Coverage"];
+  const sp = ["Solar Inverter Repair & AMC", "Plant O&M", "Solar & Substation Design & PMC", "Solar EPC", "IoT & SCADA Monitoring", "Pan India Coverage"];
   return (
     <section className="hp-sec" style={{ background: "#fff" }}>
       <div className="ag" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "72px", alignItems: "center" }}>
@@ -952,7 +1088,7 @@ function About() {
           <span className="slabel">Who We Are</span>
           <h2 className="h-sec" style={{ marginBottom: 20 }}>Powering India&apos;s Clean Energy Future</h2>
           <p className="body-p">Founded in 2017, Sunce Renewables Pvt. Ltd. is headquartered in Sector 63, NOIDA. We provide innovative products and service solutions — delivering expert consultancy from project conception all the way to commissioning.</p>
-          <p className="body-p">Our engineers design solar plants, substations and transmission lines, build them through EPC, manage projects through PMC, keep running plants healthy with PCB-level inverter repair and maintenance, and give owners full visibility through IoT &amp; SCADA monitoring.</p>
+          <p className="body-p">Our engineers design solar plants, substations and transmission lines, build them through EPC, manage projects through PMC, keep running plants healthy with PCB-level inverter repair and O&amp;M, and give owners full visibility through IoT &amp; SCADA monitoring.</p>
           <div className="sp-list">
             {sp.map((item) => (
               <div key={item} className="sp-item">
@@ -1010,7 +1146,7 @@ function Projects() {
     pos?: string;
   }> = [
     { src: "/sunce1.jpeg", label: "Inverter PCB Repair Lab" },
-    { src: "/sunce2.jpg", label: "Solar Farm Maintenance" },
+    { src: "/sunce2.jpg", label: "Solar Farm O&M" },
     { src: "/sunce4.jpg", label: "SCADA Control Room" },
     {
       src: "/design.png.webp",
@@ -1125,7 +1261,6 @@ export default function HomePage() {
     <main>
       <style dangerouslySetInnerHTML={{ __html: GLOBAL_CSS }} />
       <Hero />
-      <Ticker />
       <CuttingEdgeIntro />
       <Services />
       <Segments />

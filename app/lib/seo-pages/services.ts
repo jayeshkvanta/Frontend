@@ -153,7 +153,7 @@ export const SERVICES: LandingPage[] = [
       {
         heading: "Solar inverter AMC plans",
         paragraphs: [
-          "Our solar inverter AMC services combine scheduled preventive maintenance with priority breakdown support. Plans are tailored to plant size, inverter count, site conditions and how critical uptime is for your business. Commercial and industrial customers can bundle inverter AMC with complete solar plant maintenance.",
+          "Our solar inverter AMC services combine scheduled preventive maintenance with priority breakdown support. Plans are tailored to plant size, inverter count, site conditions and how critical uptime is for your business. Commercial and industrial customers can bundle inverter AMC with complete solar plant O&M.",
         ],
       },
       {
@@ -185,8 +185,8 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "solar-inverter-pcb-repair",
     gallery: [
-      { src: "/services/inverter-relay-repair.jpg", alt: "Solar inverter auxiliary relay fault diagnosis and relay circuit repair", poster: true },
-      { src: "/services/inverter-out-of-warranty.jpg", alt: "Out-of-warranty solar inverter repair support from Sunce", poster: true },
+      { src: "/services/photos/inverter-relay-board.jpg", alt: "Relay circuit on a solar inverter control board" },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
     ],
     name: "Solar Inverter PCB Repair",
     title: "Solar Inverter PCB & Circuit Board Repair",
@@ -249,8 +249,8 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "on-grid-solar-inverter-repair",
     gallery: [
-      { src: "/services/inverter-multi-brand.jpg", alt: "Multi-brand solar inverter repair support under one roof", poster: true },
-      { src: "/services/inverter-repair-workflow.jpg", alt: "Faster, reliable solar inverter repair workflow from Sunce", poster: true },
+      { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
     ],
     name: "On-Grid Solar Inverter Repair",
     title: "On-Grid & Grid-Tie Solar Inverter Repair",
@@ -352,8 +352,8 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "hybrid-solar-inverter-repair",
     gallery: [
-      { src: "/services/inverter-imported.jpg", alt: "Component-level repair for imported solar inverters", poster: true },
-      { src: "/services/inverter-multi-brand.jpg", alt: "Multi-brand solar inverter repair support under one roof", poster: true },
+      { src: "/services/photos/inverter-imported-unit.jpg", alt: "Imported solar inverter on the repair bench" },
+      { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
     ],
     name: "Hybrid Solar Inverter Repair",
     title: "Hybrid Solar Inverter Repair Services",
@@ -399,8 +399,8 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "string-and-central-inverter-repair",
     gallery: [
-      { src: "/services/inverter-multi-brand.jpg", alt: "Multi-brand solar inverter repair support under one roof", poster: true },
-      { src: "/services/inverter-repair-workflow.jpg", alt: "Faster, reliable solar inverter repair workflow from Sunce", poster: true },
+      { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
     ],
     name: "String & Three Phase Inverter Repair",
     title: "String, Central & Three Phase Solar Inverter Repair",
@@ -453,17 +453,17 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "commercial-industrial-solar-inverter-repair",
     gallery: [
-      { src: "/services/inverter-repair-workflow.jpg", alt: "Faster, reliable solar inverter repair workflow from Sunce", poster: true },
-      { src: "/services/inverter-multi-brand.jpg", alt: "Multi-brand solar inverter repair support under one roof", poster: true },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
+      { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
     ],
     name: "Commercial & Industrial Inverter Repair",
     title: "Commercial & Industrial Solar Inverter Repair",
     description:
-      "Commercial and industrial solar inverter repair for factories, offices, warehouses and institutions. Fast diagnosis, AMC, standby support and plant maintenance.",
+      "Commercial and industrial solar inverter repair for factories, offices, warehouses and institutions. Fast diagnosis, AMC, standby support and plant O&M.",
     h1: "Commercial & Industrial Solar Inverter Repair",
     kicker: "For Factories · Offices · Warehouses · Institutions",
     intro: [
-      "For a business, every hour of inverter downtime is lost savings. Sunce Renewables supports commercial and industrial solar plant owners with fast solar inverter repair, preventive maintenance and complete plant care, so your rooftop or ground-mounted plant keeps generating.",
+      "For a business, every hour of inverter downtime is lost savings. Sunce Renewables supports commercial and industrial solar plant owners with fast solar inverter repair, preventive maintenance and complete O&M, so your rooftop or ground-mounted plant keeps generating.",
     ],
     keywords: [
       "commercial solar inverter repair",
@@ -491,7 +491,7 @@ export const SERVICES: LandingPage[] = [
       {
         heading: "What businesses get from Sunce",
         bullets: [
-          "Single point of contact for repair, AMC and maintenance",
+          "Single point of contact for repair, AMC and O&M",
           "Priority breakdown response for contracted sites",
           "Multi-brand expertise for sites with mixed inverters",
           "Root-cause analysis and service reports for management",
@@ -502,15 +502,15 @@ export const SERVICES: LandingPage[] = [
     faqs: [
       {
         q: "Can you take over maintenance of a plant installed by another EPC?",
-        a: "Yes. We regularly take over plant maintenance and inverter repair for plants installed by other companies, starting with a health audit of the inverters and plant.",
+        a: "Yes. We regularly take over O&M and inverter repair for plants installed by other companies, starting with a health audit of the inverters and plant.",
       },
     ],
   },
   {
     slug: "solar-inverter-troubleshooting",
     gallery: [
-      { src: "/services/inverter-relay-repair.jpg", alt: "Solar inverter auxiliary relay fault diagnosis and relay circuit repair", poster: true },
-      { src: "/services/inverter-data-logging.jpg", alt: "Inverter data logging issues — log error diagnosis and data system repair", poster: true },
+      { src: "/services/photos/inverter-relay-board.jpg", alt: "Relay circuit on a solar inverter control board" },
+      { src: "/services/photos/inverter-data-logging-site.jpg", alt: "Engineer checking an inverter data logger on site" },
     ],
     name: "Solar Inverter Troubleshooting",
     title: "Solar Inverter Troubleshooting & Fault Diagnosis",
@@ -614,8 +614,8 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "solar-inverter-replacement",
     gallery: [
-      { src: "/services/inverter-out-of-warranty.jpg", alt: "Out-of-warranty solar inverter repair support from Sunce", poster: true },
-      { src: "/services/inverter-imported.jpg", alt: "Component-level repair for imported solar inverters", poster: true },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
+      { src: "/services/photos/inverter-imported-unit.jpg", alt: "Imported solar inverter on the repair bench" },
     ],
     name: "Solar Inverter Replacement",
     title: "Solar Inverter Replacement Services",
@@ -661,14 +661,14 @@ export const SERVICES: LandingPage[] = [
   },
   {
     slug: "solar-plant-operation-maintenance",
-    name: "Solar Plant Maintenance",
-    title: "Solar Plant Operation & Maintenance Services",
+    name: "Solar Plant O&M",
+    title: "Solar Plant Operation & Maintenance (O&M) Services",
     description:
-      "Solar power plant operation and maintenance — rooftop and ground-mounted plants. Inspection, cleaning, fault detection, inverter care, breakdown support and reporting.",
-    h1: "Solar Plant Operation & Maintenance Services",
+      "Solar power plant maintenance and O&M — rooftop and ground-mounted plants. Inspection, cleaning, fault detection, inverter care, breakdown support and reporting.",
+    h1: "Solar Plant Operation & Maintenance (O&M) Services",
     kicker: "Rooftop · Ground-Mounted · Utility Scale",
     intro: [
-      "A solar plant is a long-term energy asset. Sunce Renewables' plant maintenance services keep rooftop and ground-mounted solar power plants safe, clean and productive through preventive maintenance, corrective repairs, monitoring and clear reporting.",
+      "A solar plant is a long-term energy asset. Sunce Renewables' O&M services keep rooftop and ground-mounted solar power plants safe, clean and productive through preventive maintenance, corrective repairs, monitoring and clear reporting.",
     ],
     keywords: [
       "solar plant maintenance services",
@@ -683,7 +683,7 @@ export const SERVICES: LandingPage[] = [
     serviceType: "Solar plant operation and maintenance",
     sections: [
       {
-        heading: "Our solar plant maintenance scope",
+        heading: "Our solar O&M scope",
         bullets: [
           "Preventive maintenance of inverters, ACDB, DCDB and transformers",
           "Module cleaning schedules and vegetation control",
@@ -759,7 +759,7 @@ export const SERVICES: LandingPage[] = [
   {
     slug: "scada-solar-monitoring",
     gallery: [
-      { src: "/services/inverter-data-logging.jpg", alt: "Inverter data logging issues — log error diagnosis and data system repair", poster: true },
+      { src: "/services/photos/inverter-data-logging-site.jpg", alt: "Engineer checking an inverter data logger on site" },
     ],
     name: "SCADA & Solar Monitoring",
     title: "SCADA & Remote Solar Plant Monitoring Services",

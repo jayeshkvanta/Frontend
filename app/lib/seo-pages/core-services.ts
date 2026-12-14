@@ -10,14 +10,14 @@ export const CORE_SERVICES: LandingPage[] = [
   {
     slug: "solar-inverter",
     name: "Solar Inverter Repair",
-    title: "Solar Inverter Repair, AMC & Maintenance Services",
+    title: "Solar Inverter Repair, AMC & O&M Services",
     description:
-      "Solar inverter repair, PCB-level diagnostics, preventive maintenance and AMC for on-grid, off-grid, hybrid, string and central inverters across India.",
+      "Solar inverter repair, PCB-level diagnostics, maintenance, AMC and O&M for on-grid, off-grid, hybrid, string and central inverters across India.",
     h1: "Solar Inverter Repair Services",
-    kicker: "Repair · Maintenance & AMC · PCB Repair",
+    kicker: "Repair · Maintenance & AMC · O&M",
     intro: [
       "A stopped inverter means zero generation, even when the solar panels are working perfectly. Sunce Renewables diagnoses the actual fault — down to the PCB and component level — and repairs it, instead of pushing you towards an expensive replacement.",
-      "From a single rooftop inverter to utility-scale central inverters, our workshop in Noida and field teams across India handle repair, preventive maintenance, annual maintenance contracts and complete solar plant maintenance.",
+      "From a single rooftop inverter to utility-scale central inverters, our workshop in Noida and field teams across India handle repair, preventive maintenance, annual maintenance contracts and complete plant O&M.",
     ],
     keywords: [
       "solar inverter services",
@@ -25,7 +25,7 @@ export const CORE_SERVICES: LandingPage[] = [
       "solar inverter maintenance",
       "solar inverter AMC",
       "solar inverter PCB repair",
-      "solar plant maintenance",
+      "solar plant O&M",
     ],
     serviceType: "Solar inverter repair and maintenance",
     areaServed: ["India"],
@@ -33,11 +33,11 @@ export const CORE_SERVICES: LandingPage[] = [
     gallery: [
       { src: "/4.webp", alt: "Sunce technicians repairing solar inverter PCBs at the Noida workshop" },
       { src: "/sunce2.jpg", alt: "Technician checking string inverters on site" },
-      { src: "/services/inverter-repair-workflow.jpg", alt: "Faster, reliable solar inverter repair workflow from Sunce", poster: true },
-      { src: "/services/inverter-multi-brand.jpg", alt: "Multi-brand solar inverter repair support under one roof", poster: true },
-      { src: "/services/inverter-imported.jpg", alt: "Component-level repair for imported solar inverters", poster: true },
-      { src: "/services/inverter-out-of-warranty.jpg", alt: "Out-of-warranty solar inverter repair support from Sunce", poster: true },
-      { src: "/services/inverter-relay-repair.jpg", alt: "Solar inverter auxiliary relay fault diagnosis and relay circuit repair", poster: true },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
+      { src: "/services/photos/inverter-brands-lineup.jpg", alt: "Solar inverters from multiple brands repaired by Sunce" },
+      { src: "/services/photos/inverter-imported-unit.jpg", alt: "Imported solar inverter on the repair bench" },
+      { src: "/services/photos/inverter-pcb-testing.jpg", alt: "Technician testing a solar inverter power board at the Sunce workshop" },
+      { src: "/services/photos/inverter-relay-board.jpg", alt: "Relay circuit on a solar inverter control board" },
     ],
     highlights: [
       "PCB & component-level repair",
@@ -45,7 +45,7 @@ export const CORE_SERVICES: LandingPage[] = [
       "String & central inverters",
       "Out-of-warranty inverters",
       "Maintenance & AMC",
-      "Plant maintenance",
+      "Plant O&M",
     ],
     sections: [
       {
@@ -149,9 +149,11 @@ export const CORE_SERVICES: LandingPage[] = [
     },
     image: "/sunce1.jpeg",
     gallery: [
-      { src: "/services/project-execution-oversight.jpg", alt: "Project execution oversight — site supervision, quality checks and progress tracking", poster: true },
+      { src: "/services/photos/execution-site.jpg", alt: "Solar project construction with mounting structures and module rows" },
       { src: "/sunce1.jpeg", alt: "Utility-scale solar plant designed and managed by Sunce Renewables" },
       { src: "/about-meeting.png", alt: "Project planning and design review meeting" },
+      { src: "/hero.webp", alt: "Ground-mounted solar plant with long module rows" },
+      { src: "/sunce4.jpg", alt: "Site team installing solar modules under project supervision" },
     ],
     highlights: [
       "ISO 9001 Certified — Accredited quality management system",
@@ -350,7 +352,7 @@ export const CORE_SERVICES: LandingPage[] = [
         bullets: [
           "Technical Due Diligence — Pre-financial-close review of project design, equipment specs, EPC contracts, and energy yield assessments.",
           "Construction Monitoring — Periodic site visits and progress reports verifying construction quality, schedule adherence, and contract compliance.",
-          "Contract & Procurement Review — Independent review of EPC, maintenance and supply contracts to identify technical risks and protect lender interests.",
+          "Contract & Procurement Review — Independent review of EPC, O&M, and supply contracts to identify technical risks and protect lender interests.",
           "Financial Terms Review — Review of loan covenants, drawdown conditions, DSRA requirements, debt service ratios, and lender security package.",
           "Energy Yield & Financial Model — Assessment of P50/P90 energy estimates, tariff assumptions, financial model inputs, and IRR/DSCR deviation analysis.",
           "Commissioning Certification — Independent verification of testing and commissioning procedures before drawdown of final loan tranches.",
@@ -377,7 +379,7 @@ export const CORE_SERVICES: LandingPage[] = [
         bullets: [
           "Ajeet Mishra, Founder & CEO — 16+ years of experience in solar, business development, design & engineering. Led 100MW+ rooftop and 1GW+ ground-mount solar projects.",
           "Divy Tiwari, Founder & COO — 14+ years of experience in solar project execution and site management. Expertise in operations and large-scale project delivery.",
-          "Vedansh Shrivastava, Founder & CTO — 22+ years of experience in solar technology, plant maintenance and inverter engineering. Experienced in managing 500MW+ solar projects.",
+          "Vedansh Shrivastava, Founder & CTO — 22+ years of experience in solar technology, O&M and inverter engineering. Experienced in managing 500MW+ solar projects.",
         ],
       },
       {
@@ -457,7 +459,7 @@ export const CORE_SERVICES: LandingPage[] = [
     },
     image: "/sunce4.jpg",
     gallery: [
-      { src: "/services/project-execution-oversight.jpg", alt: "Project execution oversight — site supervision, quality checks and progress tracking", poster: true },
+      { src: "/services/photos/execution-site.jpg", alt: "Solar project construction with mounting structures and module rows" },
       { src: "/sunce4.jpg", alt: "Sunce technicians installing rooftop solar modules" },
       { src: "/sunce1.jpeg", alt: "Ground-mounted utility-scale solar plant" },
     ],
@@ -514,7 +516,7 @@ export const CORE_SERVICES: LandingPage[] = [
           "Procurement schedules & vendor contracts",
           "Progress reports & milestone certificates",
           "SAT / PAT reports & commissioning certificates",
-          "As-built documentation & plant handover package",
+          "As-built documentation & O&M handover package",
         ],
       },
       {
@@ -530,7 +532,7 @@ export const CORE_SERVICES: LandingPage[] = [
     faqs: [
       {
         q: "What does your EPC scope cover?",
-        a: "IS / IEC compliant EPC delivery for utility-scale solar plants, from 1 MW rooftops to 500 MW+ ground-mount projects: engineering & design, procurement & supply chain, construction execution, testing and commissioning and plant handover.",
+        a: "IS / IEC compliant EPC delivery for utility-scale solar plants, from 1 MW rooftops to 500 MW+ ground-mount projects: engineering & design, procurement & supply chain, construction execution, testing and commissioning, and O&M handover.",
       },
       {
         q: "Do you also design and manage projects without EPC?",
@@ -566,7 +568,7 @@ export const CORE_SERVICES: LandingPage[] = [
     gallery: [
       { src: "/SNet String Monitoring Box.webp", alt: "SNet string monitoring box for solar plant monitoring" },
       { src: "/sunce2.jpg", alt: "Solar plant monitored with Sunce IoT and SCADA" },
-      { src: "/services/inverter-data-logging.jpg", alt: "Inverter data logging issues — log error diagnosis and data system repair", poster: true },
+      { src: "/services/photos/inverter-data-logging-site.jpg", alt: "Engineer checking an inverter data logger on site" },
     ],
     highlights: [
       "Inverter & string-level data",
@@ -606,7 +608,7 @@ export const CORE_SERVICES: LandingPage[] = [
       {
         heading: "Monitoring-led maintenance",
         paragraphs: [
-          "Combined with our maintenance teams, monitoring data turns maintenance from reactive to planned: faults are flagged automatically and field visits go straight to the string or inverter that needs attention.",
+          "Combined with our O&M teams, monitoring data turns maintenance from reactive to planned: faults are flagged automatically and field visits go straight to the string or inverter that needs attention.",
         ],
       },
     ],

@@ -17,7 +17,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="ft-col">
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 20 }}>
-              <img src="/logo.jpg" alt="Sunce" style={{ width: 44, height: 44, borderRadius: 8 }} />
+              <img src="/logo.png" alt="Sunce" style={{ width: 44, height: 44, objectFit: "contain", background: "#fff", padding: 4, borderRadius: 8 }} />
               <div style={{ color: "#fff", fontWeight: 400, fontSize: "1.0625rem", letterSpacing: "0.02em" }}>SUNCE</div>
             </div>
             <p className="ft-text">

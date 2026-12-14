@@ -57,7 +57,7 @@ export const ORG_JSON_LD = {
       foundingDate: "2017",
       email: EMAIL,
       description:
-        "Sunce Renewables is an ISO 9001 certified, Noida based solar energy company with four service lines: solar inverter repair and AMC; solar, substation and transmission line design with PMC and Lender's Independent Engineering; solar EPC; and IoT & SCADA plant monitoring across India.",
+        "Sunce Renewables is an ISO 9001 certified, Noida based solar energy company with four service lines: solar inverter repair, AMC and O&M; solar, substation and transmission line design with PMC and Lender's Independent Engineering; solar EPC; and IoT & SCADA plant monitoring across India.",
       knowsAbout: [
         "Solar inverter repair",
         "Solar plant operation and maintenance",

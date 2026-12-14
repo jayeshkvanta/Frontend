@@ -1444,3 +1444,19 @@ tr:hover td { background: var(--surface2); }
 .lp-hero-media .lp-hero-img { position: relative; width: 100%; height: 100%; object-fit: cover; display: block; }
 .lp-hero-media.is-contain .lp-hero-img { object-fit: contain; }
 .lp-hero-media .lp-hero-bg { position: absolute; inset: -20px; width: calc(100% + 40px); height: calc(100% + 40px); object-fit: cover; filter: blur(22px) brightness(0.55); }
+
+/* ── Photo carousel (service pages) ── */
+.pcar { position: absolute; inset: 0; }
+.pcar-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.9s ease; overflow: hidden; }
+.pcar-slide.is-on { opacity: 1; }
+.pcar-slide .pcar-img { position: relative; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.04); transition: transform 1.4s ease; }
+.pcar-slide.is-on .pcar-img { transform: none; }
+.pcar-slide.is-contain .pcar-img { object-fit: contain; }
+.pcar-slide .pcar-bg { position: absolute; inset: -20px; width: calc(100% + 40px); height: calc(100% + 40px); object-fit: cover; filter: blur(22px) brightness(0.55); }
+.pcar-bars { position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 2; display: flex; gap: 6px; }
+.pcar-bar { position: relative; flex: 1; max-width: 48px; height: 4px; padding: 0; border: none; border-radius: 4px; background: rgba(255,255,255,0.55); cursor: pointer; overflow: hidden; }
+.pcar-bar span { position: absolute; inset: 0; background: #fff; transform-origin: left; animation-name: pcarFill; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes pcarFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.lp-split-media { position: relative; }
+.lp-split-media:hover img { transform: none; }
+@media (prefers-reduced-motion: reduce) { .pcar-bar span { animation: none; transform: scaleX(1); } .pcar-slide, .pcar-slide .pcar-img { transition: none; } }

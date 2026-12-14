@@ -6,13 +6,13 @@ import AboutContent from "./AboutContent";
 export const metadata: Metadata = pageMetadata({
   title: "About Solar Inverter Service Company in Noida",
   description:
-    "Learn about Sunce Renewables — a trusted solar inverter repair and maintenance company based in Noida, serving EPCs, industries and solar plants across India.",
+    "Learn about Sunce Renewables — a trusted solar inverter repair, maintenance and O&M company based in Noida, serving EPCs, industries and solar plants across India.",
   path: "/about",
   keywords: [
     "solar company Noida",
     "solar inverter service company India",
     "about Sunce Renewables",
-    "solar plant maintenance company",
+    "solar O&M company",
   ],
   image: "/about-meeting.png",
   imageAlt: "Sunce Renewables team meeting",

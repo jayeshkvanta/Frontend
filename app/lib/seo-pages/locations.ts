@@ -19,7 +19,7 @@ const commonServices = [
   "Solar inverter maintenance and AMC",
   "Solar inverter troubleshooting and error code repair",
   "Commercial and industrial solar inverter repair",
-  "Rooftop solar system repair and solar plant maintenance",
+  "Rooftop solar system repair and solar plant O&M",
 ];
 
 function buildLocation(l: LocationInput): LandingPage {
@@ -106,7 +106,7 @@ export const LOCATIONS: LandingPage[] = [
     localSection: {
       heading: "Why Noida customers choose Sunce",
       paragraphs: [
-        "Being local means our technicians can reach most Noida sites quickly and inverters can come straight to our workshop for bench testing. Many Noida industrial units in Phase 2, Sector 63 and the Hosiery Complex run three phase rooftop plants — we support them with inverter repair, AMC and complete plant maintenance, while housing societies and homes get the same component-level repair for residential inverters.",
+        "Being local means our technicians can reach most Noida sites quickly and inverters can come straight to our workshop for bench testing. Many Noida industrial units in Phase 2, Sector 63 and the Hosiery Complex run three phase rooftop plants — we support them with inverter repair, AMC and complete O&M, while housing societies and homes get the same component-level repair for residential inverters.",
       ],
     },
     faqs: [
@@ -134,7 +134,7 @@ export const LOCATIONS: LandingPage[] = [
       "solar inverter maintenance greater noida",
     ],
     localIntro:
-      "Greater Noida's industrial areas and institutions run some of the largest rooftop solar plants in the NCR. From our base in Noida, Sunce Renewables provides solar inverter repair and plant maintenance across Greater Noida.",
+      "Greater Noida's industrial areas and institutions run some of the largest rooftop solar plants in the NCR. From our base in Noida, Sunce Renewables provides solar inverter repair, maintenance and plant O&M across Greater Noida.",
     areas: [
       "Ecotech I, II, III and Udyog Vihar industrial areas",
       "Knowledge Park and educational campuses",
@@ -151,7 +151,7 @@ export const LOCATIONS: LandingPage[] = [
     faqs: [
       {
         q: "Do you service industrial solar plants in Greater Noida?",
-        a: "Yes. We repair commercial and industrial inverters and provide plant maintenance for factories and institutions across Greater Noida's industrial and institutional areas.",
+        a: "Yes. We repair commercial and industrial inverters and provide O&M for factories and institutions across Greater Noida's industrial and institutional areas.",
       },
     ],
     areaServed: ["Greater Noida"],
@@ -261,7 +261,7 @@ export const LOCATIONS: LandingPage[] = [
     localSection: {
       heading: "One solar service partner across the NCR",
       paragraphs: [
-        "Businesses with plants in several NCR cities can work with a single service partner for inverter repair, AMC and plant maintenance, with consistent reporting across all their sites.",
+        "Businesses with plants in several NCR cities can work with a single service partner for inverter repair, AMC and O&M, with consistent reporting across all their sites.",
       ],
     },
     faqs: [
@@ -379,7 +379,7 @@ export const LOCATIONS: LandingPage[] = [
       "Rajasthan",
       "Punjab",
       "Madhya Pradesh",
-      "and other states for plant maintenance contracts",
+      "and other states for plant O&M contracts",
     ],
     localSection: {
       heading: "Pan-India solar inverter repair",

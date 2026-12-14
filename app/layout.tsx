@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Sunce Renewables",
   },
   description:
-    "Sunce Renewables: solar inverter repair & AMC; solar, substation & transmission line design with PMC; solar EPC; and IoT & SCADA plant monitoring across India.",
+    "Sunce Renewables: solar inverter repair, AMC & O&M; solar, substation & transmission line design with PMC; solar EPC; and IoT & SCADA plant monitoring across India.",
   keywords: [
     "solar inverter repair",
     "solar inverter services India",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "solar inverter breakdown service",
     "PCB repair for solar inverter",
     "SCADA monitoring solar plant",
-    "solar plant maintenance services",
+    "solar O&M services",
     "solar inverter repair Noida",
     "renewable energy services India",
     "solar EPC company",
