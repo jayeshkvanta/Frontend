@@ -153,12 +153,14 @@ const GLOBAL_CSS = `
   .svc-car-dot { position: relative; width: 28px; height: 4px; padding: 0; border: none; border-radius: 4px; background: rgba(255,255,255,0.6); cursor: pointer; overflow: hidden; }
   .svc-car-dot.is-on { width: 44px; }
   @media (prefers-reduced-motion: reduce) { .hh-car-bar span, .svc-car-dot span { animation: none; transform: scaleX(1); } .hh-bg, .svc-car-img { transition: none; } }
-  .hh-overlay { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(246,248,253,0.96) 0%, rgba(246,248,253,0.88) 40%, rgba(246,248,253,0.35) 66%, rgba(246,248,253,0.05) 100%); }
+  .hh-overlay { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(10,16,40,0.8) 0%, rgba(10,16,40,0.62) 42%, rgba(10,16,40,0.18) 70%, rgba(10,16,40,0) 100%); }
   .hh-main { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 48px; padding-bottom: 40px; }
   .hh-content { max-width: 640px; align-self: center; }
   .hh-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; margin-bottom: 20px; border: 1px solid var(--border-site); border-radius: 999px; background: rgba(255,255,255,0.8); font-size: 0.75rem; font-weight: 600; color: var(--ink); }
   .hh-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--brand); }
-  .hh .home-hero-title { margin: 0 0 18px !important; line-height: 1.3 !important; }
+  .hh .home-hero-title { margin: 0 0 18px !important; line-height: 1.3 !important; color: #fff !important; }
+  .hh .home-hero-title span { color: #A9BBFA !important; }
+  .hh .home-hero-copy { color: rgba(255,255,255,0.9) !important; }
   .hh .home-hero-copy { margin: 0 0 28px !important; }
   .hh-actions { display: flex; gap: 14px; flex-wrap: wrap; }
   .hh-stats { display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid var(--border-site); border-radius: 16px; box-shadow: none; min-width: 340px; }
@@ -190,7 +192,7 @@ const GLOBAL_CSS = `
   }
   @media (max-width: 768px) {
     .hh { min-height: 0; padding-top: 92px; }
-    .hh-overlay { background: rgba(246,248,253,0.9); }
+    .hh-overlay { background: rgba(10,16,40,0.72); }
     .hh-main { gap: 32px; padding-bottom: 40px; }
     .hh-eyebrow { margin-bottom: 20px; }
     .hh .home-hero-copy { margin-bottom: 28px !important; }
@@ -437,7 +439,13 @@ function Hero() {
   return (
     <section className="home-hero hh">
       <div className="hh-bgs" aria-hidden="true">
-        <div className="hh-bg is-on" style={{ backgroundImage: "url('/hero.webp')", backgroundPosition: "center" }} />
+        {HERO_SERVICES.map((sv, i) => (
+          <div
+            key={sv.href}
+            className={`hh-bg${i === slide ? " is-on" : ""}`}
+            style={{ backgroundImage: `url('${sv.bg}')`, backgroundPosition: sv.bgPos }}
+          />
+        ))}
       </div>
       <div className="hh-overlay" aria-hidden="true" />
 
@@ -496,18 +504,6 @@ function Hero() {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
-          <div className="hh-car-media">
-            {HERO_SERVICES.map((sv, i) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                key={sv.href}
-                src={sv.img}
-                alt={sv.title}
-                className={`hh-car-img${i === slide ? " is-on" : ""}`}
-                style={{ objectPosition: sv.pos }}
-              />
-            ))}
-          </div>
           <div className="hh-car-body">
           <div className="hh-car-top">
             <span className="hh-car-kicker">Our Services</span>
@@ -576,6 +572,8 @@ const HERO_SERVICES = [
     href: "/services/solar-inverter",
     img: "/services/photos/inverter-relay-board.jpg",
     pos: "center",
+    bg: "/services/photos/inverter-pcb-closeup-wide.jpg",
+    bgPos: "right center",
     desc: "Component-level repair for all major inverter brands, preventive maintenance, AMCs and complete plant O&M.",
   },
   {
@@ -584,6 +582,8 @@ const HERO_SERVICES = [
     href: "/services/design-pmc",
     img: "/sunce1.jpeg",
     pos: "center 78%",
+    bg: "/sunce1.jpeg",
+    bgPos: "center 80%",
     desc: "IEC / IS compliant design for solar plants, substations and transmission lines, with independent project management.",
   },
   {
@@ -592,6 +592,8 @@ const HERO_SERVICES = [
     href: "/services/epc",
     img: "/sunce4.jpg",
     pos: "center",
+    bg: "/sunce4.jpg",
+    bgPos: "center",
     desc: "End-to-end solar EPC under one contract, from 1 MW rooftops to 500 MW+ ground-mount plants.",
   },
   {
@@ -600,6 +602,8 @@ const HERO_SERVICES = [
     href: "/services/iot-scada",
     img: "/services/photos/inverter-data-logging-site.jpg",
     pos: "center 30%",
+    bg: "/sunce2.jpg",
+    bgPos: "center 35%",
     desc: "String and inverter-level monitoring with our own SNet devices, live dashboards and automated alerts.",
   },
 ];

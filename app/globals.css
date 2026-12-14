@@ -1347,7 +1347,7 @@ tr:hover td { background: var(--surface2); }
 @media (max-width: 768px) { .home-hero-copy { max-width: none !important; font-size: 0.875rem !important; } }
 /* Mobile hero: readable overlay + 2x2 stats */
 @media (max-width: 768px) {
-  .home-hero-overlay { background: rgba(246,248,253,0.9) !important; }
+  .home-hero-overlay:not(.hh-overlay) { background: rgba(246,248,253,0.9) !important; }
   .home-stats-card { padding: 0 !important; }
   .home-stats-card .sb-inner { display: grid !important; grid-template-columns: 1fr 1fr; }
   .home-stats-card .sb-item { padding: 14px 8px !important; border-right: 1px solid var(--border-site) !important; border-bottom: 1px solid var(--border-site); }
