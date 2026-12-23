@@ -1460,3 +1460,62 @@ tr:hover td { background: var(--surface2); }
 .lp-split-media { position: relative; }
 .lp-split-media:hover img { transform: none; }
 @media (prefers-reduced-motion: reduce) { .pcar-bar span { animation: none; transform: scaleX(1); } .pcar-slide, .pcar-slide .pcar-img { transition: none; } }
+
+/* ── ERP: Advanced reports ── */
+.arp-tabs { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 18px; background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; }
+.arp-tab { padding: 8px 16px; border: none; border-radius: 7px; background: transparent; font-family: var(--font); font-size: 13px; font-weight: 600; color: var(--text2); cursor: pointer; }
+.arp-tab.is-on { background: var(--surface); color: var(--accent3); box-shadow: var(--shadow-sm); }
+.arp { display: grid; gap: 14px; }
+.arp .table-header { padding: 11px 16px; }
+.arp .table-title { font-size: 15px; }
+.arp-filters { padding: 14px 16px; }
+.arp-filters .form-select, .arp-filters .form-input { padding: 7px 10px; font-size: 12px; }
+.arp-filters .form-label { font-size: 10px; }
+.arp-filter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.arp-filter-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.arp-filter-hint { font-size: 12px; color: var(--text3); }
+.arp-error { margin-top: 10px; font-size: 12px; color: var(--red); }
+.arp-summary { padding: 12px 18px; border-left: 4px solid var(--accent); }
+.arp-summary-title { font-size: 13px; font-weight: 700; color: #1e3a8a; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.6px; }
+.arp-summary ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.arp-summary li { font-size: 13px; line-height: 1.55; color: var(--text); }
+.arp-kpis { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.arp-kpi { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px 10px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.arp-kpi-bar { position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+.arp-kpi-label { font-size: 10px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px; }
+.arp-kpi-value { font-size: 20px; font-weight: 700; color: var(--text); line-height: 1.1; }
+.arp-kpi-sub { font-size: 11px; color: var(--text2); margin-top: 4px; }
+.arp-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.arp-chart .table-header { gap: 10px; flex-wrap: wrap; }
+.arp-chart-note { font-size: 12px; color: var(--text3); }
+.arp-chart-body { padding: 10px 14px; display: flex; justify-content: center; }
+.arp-tables { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; align-items: start; }
+.arp-table-scroll { overflow-x: auto; }
+.arp-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.arp-table th { text-align: left; padding: 8px 12px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text3); background: var(--surface2); border-bottom: 1px solid var(--border); white-space: nowrap; }
+.arp-table td { padding: 6px 12px; border-bottom: 1px solid var(--border); color: var(--text); }
+.arp-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.arp-table tbody tr:hover td { background: var(--accent-soft); }
+.arp-total td { font-weight: 700; background: var(--surface2); }
+.arp-strong { font-weight: 700; color: #b45309 !important; }
+.arp-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+.arp-meter { display: inline-block; width: 54px; height: 6px; border-radius: 6px; background: var(--border); margin-right: 8px; vertical-align: middle; overflow: hidden; }
+.arp-meter span { display: block; height: 100%; background: #16a34a; }
+.arp-empty { text-align: center; color: var(--text3); padding: 24px !important; }
+.arp-more { padding: 10px 14px; text-align: center; border-top: 1px solid var(--border); }
+@media (max-width: 1280px) { .arp-kpis { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 1100px) { .arp-charts, .arp-tables { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .arp-kpis { grid-template-columns: 1fr 1fr; } .arp-kpi-value { font-size: 22px; } }
+.arp-foot-note { font-size: 12px; color: var(--text3); text-align: right; }
+/* ERP chart hover tooltips */
+.rc-wrap { position: relative; width: 100%; margin: 0 auto; }
+.rc-tip { position: absolute; z-index: 20; pointer-events: none; min-width: 140px; background: #0f172a; color: #ffffff; border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.4; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18); white-space: nowrap; }
+.rc-tip-title { font-weight: 700; margin-bottom: 4px; }
+.rc-tip-row { display: flex; align-items: center; gap: 6px; }
+.rc-tip-dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; }
+.rc-tip-label { color: #cbd5e1; flex: 1; }
+.rc-tip-val { font-weight: 700; margin-left: 12px; }
+.arp-pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; border-top: 1px solid var(--border2); flex-wrap: wrap; }
+.arp-pager-info { font-size: 12px; color: var(--text3); }
+.arp-pager-ctrl { display: flex; align-items: center; gap: 10px; }
+.arp-pager-page { font-size: 12px; color: var(--text3); font-family: var(--mono); }
